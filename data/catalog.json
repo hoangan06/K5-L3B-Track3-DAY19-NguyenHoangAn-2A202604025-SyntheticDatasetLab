@@ -1,0 +1,163 @@
+{
+  "version": "catalog-v1",
+  "facilities": [
+    {
+      "ma_co_so": "74175",
+      "ten": "Bệnh viện Hoàn Mỹ Bình Dương",
+      "source_pdf": "https://hoanmy.com/wp-content/uploads/2026/03/1.HMBDgiavpupdate2026.pdf",
+      "services": [
+        {
+          "ma_dv": "HMBD-0528",
+          "ten": "Khám Nội",
+          "pham_vi_bhyt": "bhyt",
+          "gia_bhyt": 39800,
+          "gia_thu_co_the": 90000,
+          "gia_khong_the": 90000,
+          "xac_minh": true,
+          "ty_le_tt": 1,
+          "nguon_trang": 1,
+          "nguon_cot": "Khám thường: Giá BHYT; Khám thường: Giá Bệnh viện"
+        },
+        {
+          "ma_dv": "HMBD-0839",
+          "ten": "Tổng phân tích tế bào máu ngoại vi (bằng máy đếm laser)",
+          "pham_vi_bhyt": "bhyt",
+          "gia_bhyt": 49700,
+          "gia_thu_co_the": 98000,
+          "gia_khong_the": 98000,
+          "xac_minh": true,
+          "ty_le_tt": 1,
+          "nguon_trang": 24,
+          "nguon_cot": "Khám thường: Giá BHYT; Khám thường: Giá Bệnh viện"
+        },
+        {
+          "ma_dv": "HMBD-3251",
+          "ten": "Định lượng Glucose [máu]",
+          "pham_vi_bhyt": "bhyt",
+          "gia_bhyt": 22400,
+          "gia_thu_co_the": 54000,
+          "gia_khong_the": 54000,
+          "xac_minh": true,
+          "ty_le_tt": 1,
+          "nguon_trang": 13,
+          "nguon_cot": "Khám thường: Giá BHYT; Khám thường: Giá Bệnh viện"
+        },
+        {
+          "ma_dv": "HMBD-0547",
+          "ten": "Định lượng Cholesterol toàn phần (máu)",
+          "pham_vi_bhyt": "bhyt",
+          "gia_bhyt": 28000,
+          "gia_thu_co_the": 56000,
+          "gia_khong_the": 56000,
+          "xac_minh": true,
+          "ty_le_tt": 1,
+          "nguon_trang": 12,
+          "nguon_cot": "Khám thường: Giá BHYT; Khám thường: Giá Bệnh viện"
+        },
+        {
+          "ma_dv": "HMBD-0572",
+          "ten": "Định lượng Triglycerid (máu) [Máu]",
+          "pham_vi_bhyt": "bhyt",
+          "gia_bhyt": 28000,
+          "gia_thu_co_the": 56000,
+          "gia_khong_the": 56000,
+          "xac_minh": true,
+          "ty_le_tt": 1,
+          "nguon_trang": 15,
+          "nguon_cot": "Khám thường: Giá BHYT; Khám thường: Giá Bệnh viện"
+        },
+        {
+          "ma_dv": "HMBD-0131",
+          "ten": "Khám sức khỏe (Xin việc làm)",
+          "pham_vi_bhyt": "ngoai_bhyt",
+          "gia_bhyt": null,
+          "gia_thu_co_the": null,
+          "gia_khong_the": 50000,
+          "xac_minh": true,
+          "ty_le_tt": null,
+          "nguon_trang": 1,
+          "nguon_cot": "Khám thường: Giá Bệnh viện (Giá BHYT trống)"
+        },
+        {
+          "ma_dv": "HMBD-6518",
+          "ten": "Khám Thần kinh",
+          "pham_vi_bhyt": null,
+          "gia_bhyt": null,
+          "gia_thu_co_the": 90000,
+          "gia_khong_the": 90000,
+          "xac_minh": false,
+          "ty_le_tt": null,
+          "nguon_trang": 1,
+          "nguon_cot": "Khám thường: Giá Bệnh viện"
+        }
+      ]
+    },
+    {
+      "ma_co_so": "79037",
+      "ten": "Bệnh viện Đa khoa Thủ Đức",
+      "source_pdf": "https://drive.google.com/file/d/1kZxz9Lkek3UFRwoM0KHNgVqDKTjdmcNa/view?usp=sharing",
+      "services": [
+        {
+          "ma_dv": "TDUC-043-I-013",
+          "ten": "Tổng phân tích tế bào máu ngoại vi (bằng máy đếm laser)",
+          "pham_vi_bhyt": "bhyt",
+          "gia_bhyt": 49700,
+          "gia_thu_co_the": 49700,
+          "gia_khong_the": 49700,
+          "xac_minh": true,
+          "ty_le_tt": 1,
+          "nguon_trang": 36,
+          "nguon_cot": "GIÁ BHYT; GIÁ VIỆN PHÍ; GIÁ DỊCH VỤ"
+        },
+        {
+          "ma_dv": "TDUC-049-IV-046",
+          "ten": "Định lượng Glucose [Máu]",
+          "pham_vi_bhyt": "bhyt",
+          "gia_bhyt": 22400,
+          "gia_thu_co_the": 22400,
+          "gia_khong_the": 22400,
+          "xac_minh": true,
+          "ty_le_tt": 1,
+          "nguon_trang": 40,
+          "nguon_cot": "GIÁ BHYT; GIÁ VIỆN PHÍ; GIÁ DỊCH VỤ"
+        },
+        {
+          "ma_dv": "TDUC-047-IV-003",
+          "ten": "Định lượng Cholesterol toàn phần (máu)",
+          "pham_vi_bhyt": "bhyt",
+          "gia_bhyt": 28000,
+          "gia_thu_co_the": 28000,
+          "gia_khong_the": 28000,
+          "xac_minh": true,
+          "ty_le_tt": 1,
+          "nguon_trang": 41,
+          "nguon_cot": "GIÁ BHYT; GIÁ VIỆN PHÍ; GIÁ DỊCH VỤ"
+        },
+        {
+          "ma_dv": "TDUC-047-IV-005",
+          "ten": "Định lượng Triglycerid (máu) [Máu]",
+          "pham_vi_bhyt": "bhyt",
+          "gia_bhyt": 28000,
+          "gia_thu_co_the": 28000,
+          "gia_khong_the": 28000,
+          "xac_minh": true,
+          "ty_le_tt": 1,
+          "nguon_trang": 41,
+          "nguon_cot": "GIÁ BHYT; GIÁ VIỆN PHÍ; GIÁ DỊCH VỤ"
+        },
+        {
+          "ma_dv": "TDUC-043-X-015",
+          "ten": "Siêu âm Doppler tim [khoa Nội Tim Mạch]",
+          "pham_vi_bhyt": "bhyt",
+          "gia_bhyt": 252300,
+          "gia_thu_co_the": 252300,
+          "gia_khong_the": 252300,
+          "xac_minh": false,
+          "ty_le_tt": 1,
+          "nguon_trang": 25,
+          "nguon_cot": "GIÁ BHYT; GIÁ VIỆN PHÍ; GIÁ DỊCH VỤ"
+        }
+      ]
+    }
+  ]
+}
